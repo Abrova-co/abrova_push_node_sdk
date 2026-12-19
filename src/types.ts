@@ -226,6 +226,13 @@ export interface SendPushOptions {
   sound?: string;
   threadId?: string;
   collapseKey?: string;
+  /**
+   * A new notification replaces the visible one with the same tag (text, image, buttons, data and link) and alerts
+   * again, for example `order-1042`. 1–64 letters, digits or symbols without spaces. Ignored on a `silent` send.
+   */
+  notificationTag?: string;
+  /** With `notificationTag`: show this one quietly (no sound, vibration or pop-up), e.g. for progress. Default false. */
+  notificationTagSilent?: boolean;
   category?: string;
   priority?: 'default' | 'high' | 'low';
   ttl?: number;

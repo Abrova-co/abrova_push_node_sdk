@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.10
+
+- Added: `notificationTag` on every send option and on scheduled sends. A new notification replaces the visible one that has the same tag and alerts again. `notificationTagSilent: true` updates it quietly.
+
 ## 0.1.9
 
 - Added: `conversationData({ id, senderName, senderId?, senderAvatarUrl?, title?, isGroup? })` returns the `data` keys that make the Abrova Push SDKs show a message chat-style (sender photo, one conversation together).
